@@ -1,0 +1,114 @@
+/* Trade Jury palette and pixel-art presentation */
+:root {
+  --bg: #100f18;
+  --panel: #1b141c;
+  --line: #63332d;
+  --ink: #fff0dc;
+  --muted: #c6a69a;
+  --yellow: #ffad78;
+  --green: #a5e2ad;
+  --red: #ff806b;
+  --purple: #fa9b77;
+  --orange: #ff623d;
+  --rust: #a52b2c;
+  --mono: Consolas, "Courier New", monospace;
+}
+body { color-scheme: dark; }
+.sidebar {
+  background: #18121a;
+  border-color: var(--line);
+  box-shadow: inset -3px 0 #271820;
+}
+.main {
+  background-color: var(--bg);
+  background-image: linear-gradient(#ff8c6310 1px, transparent 1px),
+    linear-gradient(90deg, #ff8c6310 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.brand-lockup .brand, .top h1, .source-deck-head h2, .card h2 {
+  color: var(--ink);
+  font-family: var(--mono);
+  font-weight: 700;
+}
+.brand-lockup .brand, .top h1 { letter-spacing: -0.05em; text-shadow: 2px 2px #702624; }
+.brand-lockup .brand { line-height: .95; }
+.brand-logo { border-radius: 0; background: var(--bg); border: 1px solid var(--line); }
+.tagline, .top p, .top .micro, .source-title span:last-child { color: var(--yellow); }
+.stage {
+  background: radial-gradient(ellipse at 51% 45%, #69232942 0, transparent 58%);
+}
+#anatomy { filter: drop-shadow(0 8px #100c16a8); }
+#guardianFigure { image-rendering: pixelated; }
+.guardian-eye {
+  border-radius: 0;
+  clip-path: polygon(20% 0, 80% 0, 80% 10%, 90% 10%, 90% 20%, 100% 20%, 100% 80%, 90% 80%, 90% 90%, 80% 90%, 80% 100%, 20% 100%, 20% 90%, 10% 90%, 10% 80%, 0 80%, 0 20%, 10% 20%, 10% 10%, 20% 10%);
+  background: #ffe4b0;
+  box-shadow: inset -4px -4px #d98c65, inset 3px 3px #fff5ce;
+}
+.guardian-pupil {
+  border-radius: 0;
+  background: #131017;
+  box-shadow: 2px 2px #724133;
+}
+.guardian-pupil:before { border-radius: 0; transform: none; background: #fff3c3; }
+.guardian-pupil:after { display: none; }
+.monitorLabel { border-right: 2px solid var(--rust); padding-right: 9px; }
+button, .social-x {
+  border: 1px solid #875041;
+  border-radius: 0;
+  background: #2b1821;
+  color: var(--ink);
+  box-shadow: 2px 2px #6a2427;
+}
+button:hover, .social-x:hover {
+  border-color: var(--yellow);
+  background: #422126;
+  color: var(--ink);
+}
+button:focus-visible, summary:focus-visible, .social-x:focus-visible, .source-window:focus-visible {
+  outline: 2px solid var(--yellow);
+  outline-offset: 3px;
+}
+.primary, .ticker {
+  border-color: #ff956b;
+  background: var(--orange);
+  color: #1b1015;
+  box-shadow: 3px 3px #922727;
+  font-weight: 700;
+}
+.primary:hover { background: var(--yellow); color: #1b1015; }
+.badge, .accountTag {
+  border-color: #854035;
+  background: #29171e;
+  color: var(--yellow);
+}
+.watchbox, .tradeCall, .card, .source-deck {
+  border-color: var(--line);
+  background: var(--panel);
+  box-shadow: 3px 3px #3d1b22;
+}
+.watchbox, .tradeCall { border-left: 3px solid var(--orange); }
+.watchbox p, .tradeCall, .card p, .feed, .code, .source-line code { color: #e5c7b7; }
+.code .comment, .feed time, .foot, .solNote, .rateNote, .paperStats,
+.watchTitle, .tokenRow .why, .performanceGrid span, .source-status,
+.source-title, .source-number, .code-comment { color: var(--muted); }
+.matrix i, .meter i { background: var(--orange); }
+.feed > div, .tokenRow { border-color: var(--line); }
+.tokenRow b, .source-title span:first-child { color: var(--ink); }
+.tokenRow .vote, .cursorBlock, .code-keyword { color: var(--yellow); }
+.tokenRow .confidence { background: var(--orange); }
+@keyframes rowflash { from { background: #ff623d36; } to { background: transparent; } }
+.tabs { background: #1d141b; }
+.tabs button, .tabs button:hover { background: transparent; box-shadow: none; }
+.tabs button:hover { border-color: var(--line); color: var(--ink); }
+.tabs button.active { border-bottom-color: var(--orange); background: #3a1e23; color: var(--yellow); }
+.card { border-top: 3px solid var(--rust); }
+.source-deck-head, .source-title, .source-status { border-color: var(--line); background: #25171e; }
+.source-columns { background: var(--line); }
+.source-pane { background: #151019; }
+.code-string { color: #f4d69a; }
+.code-number { color: #ff916b; }
+.pnlLine strong, .solBlock strong { font-variant-numeric: tabular-nums; }
+@media (max-width: 700px) {
+  .sidebar { box-shadow: none; }
+}
